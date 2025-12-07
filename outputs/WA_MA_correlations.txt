@@ -1,0 +1,40 @@
+Monthly correlation (Washington vs Massachusetts):
+Jan   -0.050206
+Feb   -0.143060
+Mar    0.122114
+Apr    0.070351
+May    0.109813
+Jun    0.159467
+Jul   -0.039346
+Aug    0.080783
+Sep    0.095616
+Oct    0.079071
+Nov    0.176366
+Dec    0.110792
+dtype: float64
+
+Seasonal correlation (Washington vs Massachusetts):
+season
+Winter   -0.066594
+Spring    0.625899
+Summer    0.263727
+Fall      0.693529
+dtype: float64
+
+High correlation months (>= 0.7):
+Series([], dtype: float64)
+
+Low / non-correlated months (<= 0.3):
+Jan   -0.050206
+Feb   -0.143060
+Mar    0.122114
+Apr    0.070351
+May    0.109813
+Jun    0.159467
+Jul   -0.039346
+Aug    0.080783
+Sep    0.095616
+Oct    0.079071
+Nov    0.176366
+Dec    0.110792
+dtype: float64
